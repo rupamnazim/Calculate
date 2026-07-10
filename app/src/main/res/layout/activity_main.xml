@@ -85,6 +85,8 @@
         android:id="@+id/result"
         android:layout_width="148dp"
         android:layout_height="58dp"
+        android:textColor="#000"
+        android:textSize="24sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
